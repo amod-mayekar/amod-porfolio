@@ -1,0 +1,974 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amod Mayekar — Software &amp; Mobile App Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b1aaa527d47a1fde===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gradient-start': '#2563EB',
+        'gradient-end': '#4F46E5',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#4F46E5',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FAFAFA',
+        'light-on-surface': '#0F172A',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#0F172A',
+        'light-surface-muted': '#F1F5F9',
+        'light-on-surface-muted': '#475569',
+        'light-on-surface-secondary': '#475569',
+        'light-border': '#E2E8F0',
+        'light-accent-tint': '#EEF2FF',
+        'light-on-accent-tint': '#3730A3',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#09090B',
+        'dark-secondary': '#60A5FA',
+        'dark-on-secondary': '#09090B',
+        'dark-surface': '#09090B',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-card': '#111827',
+        'dark-on-surface-card': '#F8FAFC',
+        'dark-surface-muted': '#1F2937',
+        'dark-on-surface-muted': '#94A3B8',
+        'dark-on-surface-secondary': '#94A3B8',
+        'dark-border': '#1F2937',
+        'dark-accent-tint': '#1E1B4B',
+        'dark-on-accent-tint': '#C7D2FE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'theme-switch': '300ms',
+        'card-hover': '250ms',
+        'scroll-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'theme-switch': '0ms',
+        'card-hover': '0ms',
+        'scroll-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'theme-switch': 'ease-in-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'scroll-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Infinite smooth horizontal marquee */
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 32s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Smooth fade-up entrance animation */
+    @keyframes fade-up-enter {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .reveal-item {
+      animation: fade-up-enter 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .reveal-delay-1 { animation-delay: 80ms; }
+    .reveal-delay-2 { animation-delay: 140ms; }
+    .reveal-delay-3 { animation-delay: 200ms; }
+    .reveal-delay-4 { animation-delay: 260ms; }
+
+    /* Dark mode subtle card glow on hover */
+    html.dark .project-card:hover {
+      box-shadow: 0 10px 30px -10px rgba(129, 140, 248, 0.18);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+      .reveal-item { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('amod-theme');
+        if (saved === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body transition-colors duration-theme-switch ease-theme-switch antialiased">
+
+  <!-- 1. Sticky Glassmorphism Navbar -->
+  <header class="sticky top-0 z-40 w-full border-b border-light-border dark:border-dark-border bg-light-surface/80 dark:bg-dark-surface/80 backdrop-blur-md transition-colors duration-theme-switch ease-theme-switch">
+    <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Left: Minimal text logo -->
+      <a href="#top" class="inline-flex items-baseline font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm">
+        <span data-design-text-token="title-lg">Amod</span><span class="text-light-primary dark:text-dark-primary" data-design-text-token="title-lg">.</span>
+      </a>
+
+      <!-- Center/Right: Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#about" class="font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">About</span>
+        </a>
+        <a href="#skills" class="font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Skills</span>
+        </a>
+        <a href="#projects" class="font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Projects</span>
+        </a>
+        <a href="#contact" class="font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Contact</span>
+        </a>
+      </nav>
+
+      <!-- Far Right: Theme Toggle + Mobile Menu Button -->
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon (Theme Toggle) -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle Light and Dark theme" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <span id="theme-icon-moon" class="material-symbols-outlined text-title-lg transition-transform duration-theme-switch" aria-hidden="true">dark_mode</span>
+          <span id="theme-icon-sun" class="material-symbols-outlined text-title-lg transition-transform duration-theme-switch hidden" aria-hidden="true">light_mode</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Animated Mobile Hamburger Drawer Menu with Backdrop Blur -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 md:hidden hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-light-on-surface/30 dark:bg-dark-surface/70 backdrop-blur-md transition-opacity duration-theme-switch opacity-0"></div>
+    <aside id="mobile-drawer-panel" class="fixed top-0 right-0 bottom-0 w-72 bg-light-surface-card dark:bg-dark-surface-card border-l border-light-border dark:border-dark-border p-gutter-lg flex flex-col justify-between shadow-xl transform translate-x-full transition-transform duration-theme-switch ease-state-change">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Menu</span>
+          <button id="mobile-menu-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile links">
+          <a href="#about" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+      <div class="pt-gutter-md border-t border-light-border dark:border-dark-border">
+        <p class="font-body text-body-sm text-light-on-surface-secondary dark:text-dark-on-surface-secondary" data-design-text-token="body-sm">
+          Kolhapur, Maharashtra, India
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top" class="max-w-6xl mx-auto px-page-margin">
+
+    <!-- 2. Hero Section -->
+    <section class="pt-section-sm md:pt-section-lg pb-section-sm flex flex-col items-start gap-gutter-lg reveal-item is-visible">
+      <!-- Status Pill Badge -->
+      <!-- COMPONENT: chip-with-icon -->
+      <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-accent-tint dark:bg-dark-accent-tint text-light-on-accent-tint dark:text-dark-on-accent-tint border border-light-border dark:border-dark-border font-label text-label-sm">
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">terminal</span>
+        <span data-design-text-token="label-sm">Software &amp; Mobile App Developer • Kolhapur, India</span>
+      </div>
+
+      <!-- Bold Headline & Tagline -->
+      <div class="flex flex-col gap-gutter-md max-w-3xl">
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+          Hi, I&#39;m Amod Mayekar.
+        </h1>
+        <p class="font-headline text-title-lg md:text-headline-md text-light-primary dark:text-dark-primary text-balance" data-design-text-token="headline-md">
+          Cross-Platform Mobile Apps — Web Frontends — Enterprise Digitization.
+        </p>
+        <p class="font-body text-body-md md:text-body-lg text-light-on-surface-secondary dark:text-dark-on-surface-secondary max-w-2xl text-pretty" data-design-text-token="body-lg">
+          Building scalable React Native, Expo, and React.js applications from concept to Google Play Store and Apple App Store releases, alongside AI-OCR and enterprise solutions.
+        </p>
+      </div>
+
+      <!-- Two CTA Buttons -->
+      <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+        <!-- COMPONENT: button-primary -->
+        <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-gradient-to-r from-gradient-start to-gradient-end text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-opacity duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">See My Work</span>
+          <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+        </a>
+
+        <!-- COMPONENT: button-secondary -->
+        <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-lg hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <span data-design-text-token="label-lg">Contact Me</span>
+        </a>
+      </div>
+
+      <!-- Infinite Smooth-Scrolling Tech-Stack Marquee -->
+      <div class="w-full pt-gutter-lg overflow-hidden marquee-wrapper" aria-label="Core technologies marquee">
+        <div class="relative w-full overflow-hidden py-gutter-sm border-y border-light-border dark:border-dark-border">
+          <div class="marquee-track flex items-center gap-gutter-md">
+            <!-- Set 1 -->
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">React Native</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">Expo</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">TypeScript</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">React.js</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">Vite</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">FastAPI</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">PostgreSQL</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">Redux Toolkit</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">PaddleOCR</span>
+            <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap" data-design-text-token="label-md">WebRTC</span>
+            <!-- Set 2 (duplicate for seamless loop) -->
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">React Native</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">Expo</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">TypeScript</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">React.js</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">Vite</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">FastAPI</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">PostgreSQL</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">Redux Toolkit</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">PaddleOCR</span>
+            <span aria-hidden="true" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border font-label text-label-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary whitespace-nowrap">WebRTC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About & Expertise (Bento Grid Layout) -->
+    <section id="about" class="py-section-sm md:py-section-lg border-t border-light-border dark:border-dark-border flex flex-col gap-gutter-xl reveal-item">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+          About &amp; Expertise
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+          Focused on shipping reliable production software across mobile, web, and intelligent document automation.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Bento Card 1 -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm flex flex-col gap-gutter-md transition-colors duration-theme-switch">
+          <div class="w-10 h-10 rounded-md bg-light-accent-tint dark:bg-dark-accent-tint text-light-on-accent-tint dark:text-dark-on-accent-tint flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smartphone</span>
+          </div>
+          <header>
+            <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card" data-design-text-token="title-lg">
+              End-to-End Mobile Development
+            </h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+            React Native &amp; Expo (SDK 53–57), App Store &amp; Play Store deployment, Android App Bundle signing, and Xcode iOS builds.
+          </p>
+        </article>
+
+        <!-- Bento Card 2 -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm flex flex-col gap-gutter-md transition-colors duration-theme-switch">
+          <div class="w-10 h-10 rounded-md bg-light-accent-tint dark:bg-dark-accent-tint text-light-on-accent-tint dark:text-dark-on-accent-tint flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+          </div>
+          <header>
+            <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card" data-design-text-token="title-lg">
+              Enterprise &amp; AI-OCR Solutions
+            </h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+            Digitization pipelines using PaddleOCR, OpenCV, Python FastAPI, and React.js for high-accuracy enterprise document workflows.
+          </p>
+        </article>
+
+        <!-- Bento Card 3 -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm flex flex-col gap-gutter-md transition-colors duration-theme-switch">
+          <div class="w-10 h-10 rounded-md bg-light-accent-tint dark:bg-dark-accent-tint text-light-on-accent-tint dark:text-dark-on-accent-tint flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+          </div>
+          <header>
+            <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card" data-design-text-token="title-lg">
+              Real-Time &amp; Scalable Systems
+            </h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+            WebRTC video calling, Socket.io signaling, reusable NPM packages, and modern state management with Redux Toolkit and Zustand.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Core Tech Stack Section -->
+    <section id="skills" class="py-section-sm md:py-section-lg border-t border-light-border dark:border-dark-border flex flex-col gap-gutter-xl reveal-item">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+          Core Tech Stack
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+          Technologies and release tooling I use daily to build and ship cross-platform apps and enterprise platforms.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+        <!-- Group 1: Mobile -->
+        <div class="p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Mobile</h3>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">React Native</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Expo</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Expo Router</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">TypeScript</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">NativeWind</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Reanimated</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Gesture Handler</span>
+          </div>
+        </div>
+
+        <!-- Group 2: Web & Frontend -->
+        <div class="p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Web &amp; Frontend</h3>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">React.js</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Vite</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <!-- Group 3: State & APIs -->
+        <div class="p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">State &amp; APIs</h3>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Redux Toolkit</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">RTK Query</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Zustand</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Axios</span>
+          </div>
+        </div>
+
+        <!-- Group 4: Backend & AI -->
+        <div class="p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Backend &amp; AI</h3>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Python</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">FastAPI</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">PostgreSQL</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">PaddleOCR</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">OpenCV</span>
+          </div>
+        </div>
+
+        <!-- Group 5: Releases & Tools -->
+        <div class="p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border flex flex-col gap-gutter-md md:col-span-2 lg:col-span-2">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Releases &amp; Tools</h3>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Google Play Store</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Apple App Store</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Xcode</span>
+            <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Selected Projects Section (2-Column Responsive Grid) -->
+    <section id="projects" class="py-section-sm md:py-section-lg border-t border-light-border dark:border-dark-border flex flex-col gap-gutter-xl reveal-item">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+          Selected Projects
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+          Production mobile applications, AI-OCR digitization pipelines, real-time communication systems, and developer tooling.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Project 1 -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="0" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                Bhujal – Groundwater Pump Monitoring App
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Enterprise borewell and pump monitoring mobile app with full development, testing, and store releases.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">React Native</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">Expo</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">Play Store &amp; App Store</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="1" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                HRRL Pachpadra – AI-OCR &amp; Digitization POC
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Document digitization Proof of Concept for HPCL Rajasthan Refinery Ltd using PaddleOCR, FastAPI, OpenCV, and React.js.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">PaddleOCR</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">FastAPI</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">OpenCV</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">React.js</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="2" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                Jewelry POS &amp; Inventory Mobile App
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              React Native POS featuring barcode scanning, tounch &amp; labor cost tracking, and GTM/MTG transaction calculations.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">React Native</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">TypeScript</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">Redux Toolkit</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="3" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                Real-Time Video Calling App &amp; NPM Package
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Zoom-style video calling app built with React Native, WebRTC, and Socket.io, packaged into a reusable NPM library.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">WebRTC</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">Socket.io</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">NPM Package</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="4" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                Enterprise Healthcare &amp; Event Portals
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Production mobile and web portals for healthcare patients, event bookings, and legacy associations.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">React.js</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">React Native</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">PostgreSQL</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-project-index="5" class="project-card group h-full p-gutter-lg rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm hover:-translate-y-1 hover:border-light-primary dark:hover:border-dark-primary transition-all duration-card-hover ease-card-hover flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface-card dark:text-dark-on-surface-card text-balance" data-design-text-token="title-lg">
+                CodeGuard – AI PR Code Reviewer
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Automated AI GitHub pull-request code reviewer introduced and co-presented for internal engineering workflows.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">GitHub</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">Python</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">AI Automation</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-body-md transition-transform duration-card-hover group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section (Formspree Integrated) -->
+    <section id="contact" class="py-section-sm md:py-section-lg border-t border-light-border dark:border-dark-border reveal-item">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left Column -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Let&#39;s Build Something Together
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary text-pretty" data-design-text-token="body-md">
+              Have a mobile app idea, enterprise digitization project, or engineering collaboration in mind? Drop a message and I&#39;ll get back to you soon.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm text-light-on-surface-secondary dark:text-dark-on-surface-secondary">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">location_on</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Kolhapur, Maharashtra</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="mailto:amodmayekar@gmail.com" aria-label="Email Amod Mayekar" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Amod Mayekar on LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Amod Mayekar on GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-muted dark:hover:bg-dark-surface-muted transition-colors duration-state-change">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Formspree-Ready Contact Card -->
+        <!-- COMPONENT: card-elevated -->
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 p-gutter-lg md:p-gutter-xl rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-sm">
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="flex flex-col gap-gutter-md">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Name</span>
+              <input type="text" name="name" required placeholder="Your name" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border placeholder:text-light-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:outline-none focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary font-body text-body-md transition-colors duration-state-change">
+            </label>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Email</span>
+              <input type="email" name="email" required inputmode="email" placeholder="you@company.com" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border placeholder:text-light-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:outline-none focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary font-body text-body-md transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Message</span>
+              <textarea name="message" rows="4" required placeholder="Tell me about your project or idea..." class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border placeholder:text-light-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:outline-none focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary focus:border-light-primary dark:focus:border-dark-primary font-body text-body-md transition-colors duration-state-change resize-y"></textarea>
+            </label>
+
+            <!-- Inline Success / Error Toast -->
+            <div id="form-toast" class="hidden p-gutter-md rounded-md font-body text-body-sm flex items-center gap-gutter-sm" role="status" aria-live="polite">
+              <span id="form-toast-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              <span id="form-toast-text" data-design-text-token="body-sm"></span>
+            </div>
+
+            <!-- COMPONENT: button-primary -->
+            <button id="contact-submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="group w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-gradient-to-r from-gradient-start to-gradient-end text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-opacity duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Send Message</span>
+              <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. Minimal Footer -->
+  <footer class="border-t border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface transition-colors duration-theme-switch">
+    <div class="max-w-6xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-surface-secondary dark:text-dark-on-surface-secondary" data-design-text-token="body-sm">
+        © 2026 Amod Mayekar — Built with care.
+      </p>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="mailto:amodmayekar@gmail.com" aria-label="Email Amod Mayekar" class="text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-light-on-surface-secondary dark:text-dark-on-surface-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+        </a>
+
+        <!-- COMPONENT: button-with-icon -->
+        <a href="#top" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface-secondary dark:text-dark-on-surface-secondary border border-light-border dark:border-dark-border font-label text-label-md hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Back to top</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div id="project-modal-backdrop" class="fixed inset-0 bg-light-on-surface/40 dark:bg-dark-surface/75 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-lg p-gutter-lg md:p-gutter-xl rounded-lg bg-light-surface-card dark:bg-dark-surface-card border border-light-border dark:border-dark-border shadow-xl flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <h3 id="modal-project-title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg"></h3>
+        <button id="project-modal-close" type="button" aria-label="Close project details" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-project-summary" class="font-body text-body-md text-light-on-surface-secondary dark:text-dark-on-surface-secondary" data-design-text-token="body-md"></p>
+      <div id="modal-project-highlights" class="flex flex-col gap-gutter-xs"></div>
+      <div id="modal-project-tags" class="flex flex-wrap gap-gutter-xs pt-gutter-xs"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Theme Toggle
+      var htmlEl = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var moonIcon = document.getElementById('theme-icon-moon');
+      var sunIcon = document.getElementById('theme-icon-sun');
+
+      function syncThemeIcons() {
+        var isDark = htmlEl.classList.contains('dark');
+        if (isDark) {
+          moonIcon.classList.add('hidden');
+          sunIcon.classList.remove('hidden');
+        } else {
+          sunIcon.classList.add('hidden');
+          moonIcon.classList.remove('hidden');
+        }
+      }
+      syncThemeIcons();
+
+      themeBtn.addEventListener('click', function () {
+        htmlEl.classList.toggle('dark');
+        var isDark = htmlEl.classList.contains('dark');
+        try {
+          localStorage.setItem('amod-theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+        syncThemeIcons();
+      });
+
+      // 2. Mobile Drawer Menu
+      var drawer = document.getElementById('mobile-drawer');
+      var drawerBackdrop = document.getElementById('mobile-drawer-backdrop');
+      var drawerPanel = document.getElementById('mobile-drawer-panel');
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var navLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function openDrawer() {
+        drawer.classList.remove('hidden');
+        openBtn.setAttribute('aria-expanded', 'true');
+        requestAnimationFrame(function () {
+          drawerBackdrop.classList.remove('opacity-0');
+          drawerPanel.classList.remove('translate-x-full');
+        });
+      }
+
+      function closeDrawer() {
+        drawerBackdrop.classList.add('opacity-0');
+        drawerPanel.classList.add('translate-x-full');
+        openBtn.setAttribute('aria-expanded', 'false');
+        setTimeout(function () {
+          drawer.classList.add('hidden');
+        }, 300);
+      }
+
+      openBtn.addEventListener('click', openDrawer);
+      closeBtn.addEventListener('click', closeDrawer);
+      drawerBackdrop.addEventListener('click', closeDrawer);
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      // 3. Scroll Reveal Observer
+      var revealEls = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // 4. Project Details Modal
+      var projectData = [
+        {
+          title: 'Bhujal – Groundwater Pump Monitoring App',
+          summary: 'Enterprise borewell and pump monitoring mobile app with full development, testing, and store releases.',
+          highlights: [
+            'Built with React Native and Expo for cross-platform reliability.',
+            'Managed Android App Bundle signing, Xcode iOS builds, and Play Store / App Store releases.',
+            'Real-time pump telemetry status and field inspection workflows.'
+          ],
+          tags: ['React Native', 'Expo', 'Play Store & App Store']
+        },
+        {
+          title: 'HRRL Pachpadra – AI-OCR & Digitization POC',
+          summary: 'Document digitization Proof of Concept for HPCL Rajasthan Refinery Ltd using PaddleOCR, FastAPI, OpenCV, and React.js.',
+          highlights: [
+            'Automated image pre-processing and deskewing pipeline with OpenCV.',
+            'High-accuracy text extraction with PaddleOCR served via Python FastAPI.',
+            'Interactive React.js verification and export interface.'
+          ],
+          tags: ['PaddleOCR', 'FastAPI', 'OpenCV', 'React.js']
+        },
+        {
+          title: 'Jewelry POS & Inventory Mobile App',
+          summary: 'React Native POS featuring barcode scanning, tounch & labor cost tracking, and GTM/MTG transaction calculations.',
+          highlights: [
+            'Fast camera-based barcode scanning for instant inventory lookup.',
+            'Precision calculation engine for tounch, labor charges, and GTM/MTG transactions.',
+            'State management powered by Redux Toolkit.'
+          ],
+          tags: ['React Native', 'TypeScript', 'Redux Toolkit']
+        },
+        {
+          title: 'Real-Time Video Calling App & NPM Package',
+          summary: 'Zoom-style video calling app built with React Native, WebRTC, and Socket.io, packaged into a reusable NPM library.',
+          highlights: [
+            'Low-latency peer-to-peer and room-based video/audio streams via WebRTC.',
+            'Real-time signaling and participant presence with Socket.io.',
+            'Published modular SDK as a reusable NPM package for internal apps.'
+          ],
+          tags: ['WebRTC', 'Socket.io', 'NPM Package']
+        },
+        {
+          title: 'Enterprise Healthcare & Event Portals',
+          summary: 'Production mobile and web portals for healthcare patients, event bookings, and legacy associations.',
+          highlights: [
+            'Patient appointment scheduling, records access, and notifications.',
+            'Event ticketing and association member management dashboards.',
+            'Backed by PostgreSQL and RESTful APIs.'
+          ],
+          tags: ['React.js', 'React Native', 'PostgreSQL']
+        },
+        {
+          title: 'CodeGuard – AI PR Code Reviewer',
+          summary: 'Automated AI GitHub pull-request code reviewer introduced and co-presented for internal engineering workflows.',
+          highlights: [
+            'Automated PR diff analysis for code quality, security, and edge-case checks.',
+            'Inline GitHub review comments integrated into team CI workflows.',
+            'Co-presented adoption guidelines to engineering teams.'
+          ],
+          tags: ['GitHub', 'Python', 'AI Automation']
+        }
+      ];
+
+      var modal = document.getElementById('project-modal');
+      var modalBackdrop = document.getElementById('project-modal-backdrop');
+      var modalClose = document.getElementById('project-modal-close');
+      var modalTitle = document.getElementById('modal-project-title');
+      var modalSummary = document.getElementById('modal-project-summary');
+      var modalHighlights = document.getElementById('modal-project-highlights');
+      var modalTags = document.getElementById('modal-project-tags');
+
+      function openProjectModal(index) {
+        var item = projectData[index];
+        if (!item) return;
+        modalTitle.textContent = item.title;
+        modalSummary.textContent = item.summary;
+        modalHighlights.innerHTML = '';
+        item.highlights.forEach(function (point) {
+          var row = document.createElement('div');
+          row.className = 'flex items-start gap-gutter-sm font-body text-body-sm text-light-on-surface dark:text-dark-on-surface';
+          row.innerHTML = '<span class="material-symbols-outlined text-body-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span><span></span>';
+          row.querySelector('span:last-child').textContent = point;
+          modalHighlights.appendChild(row);
+        });
+        modalTags.innerHTML = '';
+        item.tags.forEach(function (tag) {
+          var pill = document.createElement('span');
+          pill.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface-secondary dark:text-dark-on-surface-secondary font-label text-label-sm';
+          pill.textContent = tag;
+          modalTags.appendChild(pill);
+        });
+        modal.classList.remove('hidden');
+      }
+
+      function closeProjectModal() {
+        modal.classList.add('hidden');
+      }
+
+      document.querySelectorAll('.project-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          openProjectModal(Number(card.getAttribute('data-project-index')));
+        });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openProjectModal(Number(card.getAttribute('data-project-index')));
+          }
+        });
+      });
+
+      modalClose.addEventListener('click', closeProjectModal);
+      modalBackdrop.addEventListener('click', closeProjectModal);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeProjectModal();
+        }
+      });
+
+      // 5. Formspree Contact Form Handling
+      var form = document.getElementById('contact-form');
+      var toast = document.getElementById('form-toast');
+      var toastIcon = document.getElementById('form-toast-icon');
+      var toastText = document.getElementById('form-toast-text');
+
+      function showToast(isSuccess, message) {
+        toast.classList.remove('hidden', 'bg-success', 'text-on-success', 'bg-error', 'text-on-error');
+        if (isSuccess) {
+          toast.classList.add('bg-success', 'text-on-success');
+          toastIcon.textContent = 'check_circle';
+        } else {
+          toast.classList.add('bg-error', 'text-on-error');
+          toastIcon.textContent = 'error';
+        }
+        toastText.textContent = message;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var action = form.getAttribute('action') || '';
+        if (action.indexOf('YOUR_FORM_ID') !== -1) {
+          showToast(true, 'Thanks for reaching out! Replace YOUR_FORM_ID with your Formspree ID to enable live delivery.');
+          form.reset();
+          return;
+        }
+        fetch(action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        }).then(function (res) {
+          if (res.ok) {
+            showToast(true, 'Message sent successfully! I will get back to you soon.');
+            form.reset();
+          } else {
+            showToast(false, 'Something went wrong. Please try again or email directly.');
+          }
+        }).catch(function () {
+          showToast(false, 'Network error. Please check your connection and try again.');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
